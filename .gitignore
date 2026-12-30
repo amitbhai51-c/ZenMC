@@ -1,0 +1,7 @@
+/target/
+/ZenMC-Setup-x64.exe
+*.pdb
+*.log
+.vscode/
+.idea/
+.DS_Store
